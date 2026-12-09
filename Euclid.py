@@ -4,9 +4,9 @@ def euclid(a, b):
     elif a == 0:#проверяет число 0 или нет
         return b
     elif a > b:#проверяем какое число большее и находим остаток от деления 
-        return euclid(b,a % b)
+        return euclid(b,a % b)#запускаем евклид в правильном порядке
     elif b > a: #проверяем какое число большее и находим остаток от деления
-        return euclid(a,b % a)
+        return euclid(a,b % a)#запускаем евклид в павильном порядке
 x = 56
 y = 98
 result = euclid(x,y)#вывод
